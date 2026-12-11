@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import AppointmentBooking from './components/AppointmentBooking';
 import BloodDonation from './components/BloodDonation';
+import CareAssistantChat from './components/CareAssistantChat';
 import Navbar from './components/Navbar';
 import { INITIAL_BLOOD_REQUESTS, INITIAL_HOSPITALS } from './data/mockData';
 import type {
@@ -156,6 +157,12 @@ export default function App() {
           <span>For life-threatening emergencies, call local emergency services immediately.</span>
         </div>
       </footer>
+
+      <CareAssistantChat
+        activeMode={activeMode}
+        hospitals={hospitals}
+        bloodRequests={bloodRequests}
+      />
     </div>
   );
 }
